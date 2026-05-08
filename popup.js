@@ -760,10 +760,13 @@ async function startQueue(queue) {
   await chrome.storage.local.set({
     survey_queue: queue,
     is_running: true,
+    is_completed: false,
   });
+  await chrome.storage.local.remove(['completed_count', 'total_count']);
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   chrome.tabs.sendMessage(tab.id, { action: 'START_QUEUE' });
   setMode('running');
+  renderFlow('running');
   setTimeout(() => window.close(), 600);
 }
 
