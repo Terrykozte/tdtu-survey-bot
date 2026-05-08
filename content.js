@@ -136,11 +136,13 @@ async function processQueue() {
             }
         }
 
-        // Click submit
+        /* 
+        // Click submit - Đã tắt tự động nộp để người dùng kiểm tra lại và tự điền mục ý kiến
         const nextBtn = document.querySelector('input[value*="Tiếp tục"], input[value*="Gửi"], #btnNext, #btnSubmit');
         if (nextBtn) {
             setTimeout(() => nextBtn.click(), 800);
         }
+        */
     }
 }
 

@@ -1,8 +1,13 @@
 {
   "manifest_version": 3,
   "name": "TDTU Survey Auto-Bot",
-  "version": "1.1",
-  "description": "Tự động đánh giá khảo sát giảng viên TDTU",
+  "version": "1.0",
+  "description": "Công cụ đánh giá khảo sát nhanh môn học, giảng viên dành cho sinh viên TDTU.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
   "homepage_url": "https://github.com/Terrykozte/tdtu-survey-bot",
   "permissions": ["storage", "activeTab", "scripting"],
   "action": {

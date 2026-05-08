@@ -1,125 +1,88 @@
-# TDTU Survey Auto-Bot
+# 🤖 TDTU Survey Assistant (Auto-Bot)
 
-Extension Chrome tự động đánh giá khảo sát giảng viên TDTU — quét tất cả môn chưa đánh giá, đặt mức 1–6 cho từng câu (hoặc đặt cùng mức cho tất cả), rồi submit lần lượt.
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/Terrykozte/tdtu-survey-bot)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Platform](https://img.shields.io/badge/platform-Chrome%20|%20Edge%20|%20Brave-lightgrey.svg)](#)
 
-> Mục đích: tiết kiệm thời gian cuối kỳ khi phải đánh giá hàng chục môn với cấu trúc 16 câu lặp lại. Anh/chị vẫn nên đọc kỹ câu hỏi và chấm trung thực với những giảng viên anh/chị đánh giá cao.
+**TDTU Survey Assistant** là một Chrome Extension mạnh mẽ được thiết kế để tối ưu hóa và đẩy nhanh quá trình đánh giá khảo sát giảng viên dành cho sinh viên Đại học Tôn Đức Thắng. Công cụ giúp loại bỏ các thao tác lặp đi lặp lại một cách thông minh, giúp bạn hoàn thành khảo sát trong vài giây thay vì vài phút.
 
-## Tính năng
+---
 
-- **Quét** danh sách các môn còn `Chưa đánh giá` từ trang khảo sát TDTU.
-- **Đặt tất cả** một mức (1–6) cho cả 16 câu — đánh giá hàng loạt nhanh.
-- **Tùy chỉnh từng hạng mục** cho từng môn — chấm điểm chi tiết theo từng câu.
-- **Mở rộng câu hỏi** — click chevron để xem nội dung từng câu (VIE/ENG).
-- **Bilingual UI** — Tiếng Việt / English.
-- **Theme** — Dark / Light.
-- **Live state** — Popup hiển thị ĐANG ĐÁNH GIÁ (loading) khi bot chạy, HOÀN TẤT khi xong.
+## 📢 Lưu ý quan trọng (Disclaimer)
 
-## Cài đặt
+Đây là công cụ **hỗ trợ thao tác (Semi-Automated)**, không phải là bot tự động nộp bài hoàn toàn.
+- **Chỉ tự động Tick:** Công cụ chỉ giúp bạn chọn nhanh các mức đánh giá (radio buttons) dựa trên cấu hình của bạn.
+- **Không tự điền ý kiến:** Hai mục góp ý/ý kiến mở rộng bạn vẫn cần tự điền để đảm bảo tính cá nhân hóa.
+- **Review & Submit:** Sau khi bot điền xong, bạn cần **kiểm tra lại** và tự tay nhấn nút **"Tiếp tục"** hoặc **"Gửi"**. Điều này giúp bạn kiểm soát được nội dung đánh giá và tránh các sai sót không đáng có.
 
-### Từ source
+---
 
-1. Clone repo hoặc tải ZIP và giải nén:
-   ```bash
-   git clone https://github.com/Terrykozte/tdtu-survey-bot.git
-   ```
-2. Mở Chrome → vào `chrome://extensions`.
-3. Bật **Developer mode** (góc trên bên phải).
-4. Click **Load unpacked** → chọn thư mục `tdtu-survey-bot`.
+## ✨ Tính năng nổi bật
 
-### Từ Chrome Web Store
+- 🔍 **Quét thông minh:** Tự động nhận diện danh sách các môn học còn đang ở trạng thái "Chưa đánh giá".
+- ⚡ **Đánh giá hàng loạt:** Thiết lập mức đánh giá chung (1-6) cho toàn bộ danh sách môn học chỉ với 1 click.
+- ⚙️ **Tùy chỉnh linh hoạt:** Cho phép chấm điểm chi tiết từng môn hoặc từng hạng mục câu hỏi (16 câu/5 mục).
+- 🌐 **Hỗ trợ song ngữ:** Giao diện Tiếng Việt và English hoàn chỉnh.
+- 🌓 **Chế độ tối (Dark Mode):** Giao diện hiện đại, thân thiện với người dùng.
+- 📱 **Responsive Design:** Tự động thay đổi kích thước popup theo nội dung.
 
-*(Đang chờ duyệt — sẽ cập nhật link sau)*
+---
 
-## Cách dùng
+## 🚀 Hướng dẫn cài đặt
 
-1. Đăng nhập trang khảo sát: <https://teaching-quality-survey.tdtu.edu.vn>
-2. Mở danh sách môn cần đánh giá.
-3. Click icon extension (góc trên Chrome).
-4. **QUÉT DỮ LIỆU** → bot đọc danh sách môn `Chưa đánh giá`.
-5. Chọn cách đánh giá:
-   - **Đánh giá hàng loạt**: chọn mức 1–6 ở dưới cùng → click **ĐÁNH GIÁ** (tất cả môn cùng mức).
-   - **Đánh giá riêng từng môn**: click vào card môn → chỉnh `Đặt tất cả` hoặc `Tùy chỉnh từng hạng mục` → **LƯU** (lưu tạm) hoặc **ĐÁNH GIÁ MÔN NÀY** (gửi luôn).
-6. Bot tự động click qua từng môn, fill form, submit.
-7. Khi xong, mở lại popup → hiện **HOÀN TẤT** → click để reset.
+Vì đây là công cụ hỗ trợ cá nhân, bạn nên cài đặt theo dạng Developer Mode:
 
-## Flow trạng thái
+1. **Tải mã nguồn:**
+   - [Download ZIP](https://github.com/Terrykozte/tdtu-survey-bot/archive/refs/heads/main.zip) và giải nén.
+   - Hoặc clone repository: `git clone https://github.com/Terrykozte/tdtu-survey-bot.git`
+2. **Mở trình quản lý Extension:** Truy cập `chrome://extensions/` trên trình duyệt.
+3. **Bật chế độ nhà phát triển:** Gạt công tắc **Developer mode** ở góc trên bên phải.
+4. **Cài đặt:** Nhấn nút **Load unpacked** và chọn thư mục `tdtu-survey-bot` đã giải nén.
 
-```
-[Mở popup]
-  │
-  ├─ chưa quét ──────► LIST-EMPTY (200px)
-  │                     [QUÉT DỮ LIỆU]
-  │
-  ├─ đã quét, có môn ► LIST-READY (380px)
-  │                     [danh sách card] + [Đánh giá toàn bộ 1-6] + [QUÉT][ĐÁNH GIÁ]
-  │
-  ├─ click card ─────► DETAIL-MINI (270px)
-  │                     [Đặt tất cả 1-6] + [Tùy chỉnh từng hạng mục ⌄]
-  │                     [LƯU] [ĐÁNH GIÁ MÔN NÀY]
-  │
-  ├─ click tùy chỉnh ► DETAIL-EXPANDED (560px)
-  │                     [Đặt tất cả] + [↑ ẩn] + [16 câu] + [LƯU][ĐÁNH GIÁ]
-  │                     mỗi câu có nút ⌄ → xổ ra text VIE/ENG
-  │
-  ├─ click cài đặt ──► SETTINGS (380px)
-  │                     [Về ứng dụng] + [Theme] + [Language]
-  │
-  ├─ bấm đánh giá ───► RUNNING (280px)
-  │                     [spinner] + "Bot đang xử lý ở tab khảo sát…"
-  │                     [DỪNG TIẾN TRÌNH]
-  │
-  └─ bot xong ───────► COMPLETED (280px)
-                        [✓] + "Đã đánh giá X/Y môn"
-                        [HOÀN TẤT]
-                        click HOÀN TẤT → reset → LIST-EMPTY
-```
+---
 
-## Cấu trúc code
+## 📝 Hướng dẫn sử dụng
 
-```
+1. **Truy cập trang khảo sát:** Đăng nhập vào [Hệ thống khảo sát TDTU](https://teaching-quality-survey.tdtu.edu.vn).
+2. **Quét dữ liệu:** Mở extension và nhấn **QUÉT DỮ LIỆU**. Danh sách các môn chưa đánh giá sẽ hiện ra.
+3. **Thiết lập mức đánh giá:**
+   - Chọn mức điểm chung ở bảng dưới cùng để áp dụng cho tất cả.
+   - Hoặc click vào từng môn để tùy chỉnh chi tiết hơn.
+4. **Thực hiện:** Nhấn **ĐÁNH GIÁ**.
+5. **Kiểm tra và Nộp:** Bot sẽ tự động mở từng form và chọn các mức điểm. Bạn chỉ cần:
+   - Điền ý kiến đóng góp (nếu có).
+   - Nhấn **Tiếp tục/Gửi** để hoàn tất môn đó.
+   - Bot sẽ tự động chuyển sang môn tiếp theo trong danh sách cho đến khi hết.
+
+---
+
+## 🛠️ Cấu trúc dự án
+
+```text
 tdtu-survey-bot/
-├── manifest.json   # Chrome extension manifest v3
-├── popup.html      # UI shell + CSS
-├── popup.js        # State machine, render, i18n
-├── content.js      # Inject vào trang TDTU, scan + fill + submit
-├── README.md
-├── LICENSE
-└── .gitignore
+├── manifest.json   # Cấu hình Extension (v3)
+├── popup.html      # Giao diện điều khiển (HTML/CSS)
+├── popup.js        # Logic điều phối, i18n và quản lý trạng thái
+├── content.js      # Script tương tác trực tiếp với trang web TDTU
+├── icon.png        # Biểu tượng ứng dụng
+└── README.md       # Tài liệu hướng dẫn
 ```
 
-### Storage keys
+---
 
-| Key | Mục đích |
-|---|---|
-| `theme` | `dark` / `light` |
-| `lang` | `vi` / `en` |
-| `is_running` | bot đang chạy |
-| `is_completed` | bot vừa hoàn tất, đợi user xác nhận |
-| `completed_count` / `total_count` | hiển thị X/Y môn đã đánh giá |
-| `survey_queue` | hàng đợi môn cần xử lý |
-| `current_ratings` | mảng 16 mức (1–6) cho môn hiện tại |
+## 🤝 Đóng góp (Contribution)
 
-## Cấu trúc khảo sát (16 câu / 5 mục)
+Mọi đóng góp về code, báo lỗi (Issues) hoặc đề xuất tính năng mới luôn được chào đón.
+1. Fork dự án.
+2. Tạo nhánh tính năng (`git checkout -b feature/AmazingFeature`).
+3. Commit thay đổi (`git commit -m 'Add some AmazingFeature'`).
+4. Push lên nhánh (`git push origin feature/AmazingFeature`).
+5. Mở một Pull Request.
 
-- I. Năng lực giảng viên — 3 câu
-- II. Thái độ và sự nhiệt tình — 3 câu
-- III. Cách tổ chức và hiệu quả giảng dạy — 4 câu
-- IV. Mở rộng, gắn kết nội dung — 5 câu
-- VI. Mức độ hài lòng chung — 1 câu
+---
 
-> Lưu ý: Nếu trang khảo sát TDTU thay đổi cấu trúc, cập nhật `SURVEY_DATA` trong [`popup.js`](popup.js) và `FALLBACK_QUESTIONS` trong [`content.js`](content.js).
+## 📄 License
 
-## Roadmap
+Dự án này được phân phối dưới giấy phép MIT. Xem file `LICENSE` để biết thêm chi tiết.
 
-- [ ] Lưu lịch sử đánh giá vào storage để xem lại
-- [ ] Export ratings ra JSON/CSV
-- [ ] Phím tắt cho rate (1–6 phím số)
-- [ ] Publish lên Chrome Web Store
-
-## Đóng góp
-
-PR và issue welcome. Chú ý: dự án chỉ phục vụ mục đích cá nhân, không khuyến khích lạm dụng để spam khảo sát.
-
-## License
-
-MIT — xem [LICENSE](LICENSE).
+**Phát triển bởi [Terrykote](https://github.com/Terrykozte)**
