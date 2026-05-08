@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "TDTU Survey Auto-Bot",
+  "version": "1.1",
+  "description": "Tự động đánh giá khảo sát giảng viên TDTU",
+  "homepage_url": "https://github.com/Terrykozte/tdtu-survey-bot",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://teaching-quality-survey.tdtu.edu.vn/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
